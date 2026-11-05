@@ -1,0 +1,1 @@
+Esta sección describe los componentes y la estructura del sistema
